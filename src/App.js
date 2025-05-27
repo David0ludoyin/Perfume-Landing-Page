@@ -1,10 +1,12 @@
 import React from 'react';
-import EngineeringLanding from './EngineeringLanding'; // Import the RestaurantLanding component
+import EcommerceLanding from './Page'; // Import the RestaurantLanding component
+import Loading from './loading'
 
 function App() {
   return (
     <div className="app">
-      <EngineeringLanding />
+      <EcommerceLanding/>
+      <Loading />
     </div>
   );
 }
