@@ -1,11 +1,11 @@
 import React from 'react';
-import EcommerceLanding from './Page'; // Import the RestaurantLanding component
+import CryptoLanding from './Cryptolanding'; // Import the RestaurantLanding component
 import Loading from './loading'
 
 function App() {
   return (
-    <div className="app">
-      <EcommerceLanding/>
+    <div className="App">
+      <CryptoLanding/>
       <Loading />
     </div>
   );
