@@ -1,12 +1,20 @@
 import React from 'react';
-import CryptoLanding from './Cryptolanding'; // Import the RestaurantLanding component
-import Loading from './loading'
+import Hero from './components/Hero'
+import Benefits from './components/Benefits';
+import Products from './components/Products';
+import Testimonials from './components/Testimonials';
+import Newsletter from './components/Newsletter';
+import Footer from './components/Footer';
 
 function App() {
   return (
-    <div className="App">
-      <CryptoLanding/>
-      <Loading />
+    <div className="min-h-screen bg-white">
+      <Hero />
+      <Benefits />
+      <Products />
+      <Testimonials />
+      <Newsletter />
+      <Footer />
     </div>
   );
 }
