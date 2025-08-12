@@ -1,20 +1,20 @@
 import React from 'react';
-import Hero from './components/Hero'
-import Benefits from './components/Benefits';
-import Products from './components/Products';
-import Testimonials from './components/Testimonials';
-import Newsletter from './components/Newsletter';
-import Footer from './components/Footer';
+import  HeroSection  from './components/HeroSection';
+import  FeaturedProducts  from './components/FeaturedProducts';
+import  BenefitsSection  from './components/BenefitsSection';
+import  TestimonialsSection  from './components/TestimonialSection';
+import  NewsletterSection  from './components/NewsletterSection';
+import  FooterSection  from './components/FooterSection';
 
 function App() {
   return (
     <div className="min-h-screen bg-white">
-      <Hero />
-      <Benefits />
-      <Products />
-      <Testimonials />
-      <Newsletter />
-      <Footer />
+      <HeroSection />
+      <BenefitsSection />
+      <FeaturedProducts />
+      <TestimonialsSection />
+      <NewsletterSection />
+      <FooterSection />
     </div>
   );
 }
